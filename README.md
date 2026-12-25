@@ -159,6 +159,8 @@ Open the link from the log once to create the owner account; there is no default
 | `KNOWLEDGE_BASE_CONFIG` | `/config/knowledge-base.yaml` | The settings file |
 | `KNOWLEDGE_BASE_READER_KEY` | | The key reader links are signed with, when `readers.key` keeps its default name |
 | `OPENASY_PRODUCTS` | | The install's other OpenAsy products, for the product switcher |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `KNOWLEDGE_BASE_SECRETS_KEY_FILE` | `/run/secrets/openasy-kek` | 32-byte key-encryption key |
 | `KNOWLEDGE_BASE_DB` | `/data/knowledge-base.db` | SQLite file (WAL), on the `/data` volume |
 | `KNOWLEDGE_BASE_METRICS_PORT` | | Serve `/metrics` on this port only (ADR 0026) |
